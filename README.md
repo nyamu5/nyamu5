@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Nyamu 👋
 
-<!--
-**nyamu5/nyamu5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer with 4+ years building B2B SaaS products in TypeScript, React, and Node.js.
 
-Here are some ideas to get you started:
+Currently building AI agents and CRM integrations at [Quake.dev](https://quake.dev) — an AI-native recruitment automation platform connecting 87+ recruitment tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+TypeScript · React · Next.js · Node.js · PostgreSQL · AWS · Docker
+
+## What I'm working on
+- AI agent development and CRM integrations at Quake.dev
+- Recruitment and work-permit compliance platform for the Liberian Ministry of Labour
+
+## Open to
+Remote full-stack or AI engineering roles with EU, UK, or US-based companies.
+
+📧 nyamuwanyoike@gmail.com · [LinkedIn](https://linkedin.com/in/nyamu5)
